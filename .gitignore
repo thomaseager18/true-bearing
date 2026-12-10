@@ -1,0 +1,8 @@
+# Never commit secrets
+*SECRETS*
+*.secret
+.env
+.env.*
+# Filled-in copies of the cron SQL (hold the cron secret)
+*filled*.sql
+*-local.sql
