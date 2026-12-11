@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True Bearing – Privacy</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d2430; --muted:#5b6575; --line:#e3e7ee; --accent:#1f6f5c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12161c; --fg:#e8ecf2; --muted:#a3adbb; --line:#2a313b; --accent:#5fc3a8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:28px 0 6px; padding-top:16px; border-top:1px solid var(--line); }
+  p, li { color:var(--fg); }
+  .muted { color:var(--muted); font-size:.9rem; }
+  a { color:var(--accent); }
+  ul { padding-left:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>True Bearing – Privacy policy</h1>
+  <p class="muted">Last updated 11 December 2026</p>
+
+  <p>True Bearing is a personal goal-planning app. It helps you set goals, break them into monthly and weekly tasks, and reminds you to do them. This page explains what it stores, where, and why.</p>
+
+  <h2>What the app stores</h2>
+  <ul>
+    <li><strong>Your account:</strong> your Google name and email address, used to sign you in.</li>
+    <li><strong>What you type in:</strong> your goals, tasks, weekly reviews, life events and the money figures you enter.</li>
+    <li><strong>Settings:</strong> your reminder times and preferences.</li>
+    <li><strong>Phone notifications:</strong> a technical address for your phone so reminders can reach it.</li>
+    <li><strong>Google connection:</strong> a key that lets the app add your plan to your Google Calendar and Google Tasks. This key is kept on the server only and is never sent to your phone or shown in the app.</li>
+  </ul>
+  <p>This is stored in a private database (Supabase). Database rules mean each person can only ever read their own records. A copy is also kept on your phone so the app works without signal.</p>
+
+  <h2>What the app does with your Google account</h2>
+  <ul>
+    <li><strong>Google Calendar:</strong> it adds all-day blocks for your weekly goals, and updates or removes the ones it created. It does not read or change your other events.</li>
+    <li><strong>Google Tasks:</strong> it keeps one list called "True Bearing" in step with your tasks, including whether you have ticked them.</li>
+  </ul>
+  <p>True Bearing's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Calendar and Google Tasks is used only to keep your plan in step. It is not sold, not used for advertising, and not sent to any AI service.</p>
+
+  <h2>AI drafting (Claude)</h2>
+  <p>When you ask the app to draft your months, weeks or next steps, the goal text and figures you typed are sent to Anthropic's Claude service to write the draft. Nothing from your Google Calendar or Tasks is included. Anthropic does not use this data to train its models.</p>
+
+  <h2>Who can see your data</h2>
+  <p>Only you. The data is not sold or shared with anyone. The services the app runs on (Supabase for the database, Google for sign-in and calendar, Anthropic for drafting, GitHub for hosting the app's pages) process it only to provide the app.</p>
+
+  <h2>Keeping or removing your data</h2>
+  <ul>
+    <li><strong>Download a copy:</strong> More → Back up (download).</li>
+    <li><strong>Disconnect Google:</strong> at any time from your Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Delete everything:</strong> ask using the support email shown on the Google sign-in screen, and all your records will be deleted.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top will change.</p>
+
+  <p class="muted"><a href="./">Back to True Bearing</a></p>
+</main>
+</body>
+</html>
