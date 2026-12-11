@@ -17,9 +17,11 @@ Personal project. Lives on personal accounts only (GitHub thomaseager18, Supabas
 - Claude drafting LEFT OUT for now (11 Dec). No ANTHROPIC_API_KEY / CLAUDE_DAILY_LIMIT secrets. App falls back to its own month split and blank weeks. To turn on later: Anthropic console credit + monthly spend limit, then add ANTHROPIC_API_KEY and CLAUDE_DAILY_LIMIT=20. No app change needed.
 - No logo on the Google consent screen (avoids brand verification).
 
+- 11 Dec: Step 4 done. 6 secrets set (no Claude). All 4 functions deployed and probed: 3 refuse without sign-in, push-nudge refuses without the cron secret
+- 11 Dec: Step 6 done. cron job true-bearing-reminders active, 2 past every hour
+
 ## Next (pick up here)
-- 4C secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (mailto:personal gmail), CRON_SECRET
-- 4D deploy 4 functions (store-google-token, calendar-sync, claude-assist ON; push-nudge Verify JWT OFF). On 11 Dec all 4 returned 404 (not deployed yet)
-- Step 6 cron SQL (do not commit the filled copy), Step 7 phone tests
+- Step 7 first run on the Samsung (sign in, setup, add to home screen, test notification, calendar sync), then the tests table in SETUP.md
+- Delete TRUE-BEARING-SECRETS.txt from Downloads once it is in the password manager
 
 Not yet proven: that a signed-in user can read/write their own rows (only testable after Google sign-in works, Step 7).
