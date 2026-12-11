@@ -20,6 +20,8 @@ Personal project. Lives on personal accounts only (GitHub thomaseager18, Supabas
 - 11 Dec: Step 4 done. 6 secrets set (no Claude). All 4 functions deployed and probed: 3 refuse without sign-in, push-nudge refuses without the cron secret
 - 11 Dec: Step 6 done. cron job true-bearing-reminders active, 2 past every hour
 
+- 11 Dec: Step 7 sign-in hit localhost:3000 (Site URL not saved) then "permission denied for table google_tokens". Cause: 01_tables.sql has no GRANTs and new Supabase projects do not auto-grant. Fix: sql/03_grants.sql
+
 ## Next (pick up here)
 - Step 7 first run on the Samsung (sign in, setup, add to home screen, test notification, calendar sync), then the tests table in SETUP.md
 - Delete TRUE-BEARING-SECRETS.txt from Downloads once it is in the password manager

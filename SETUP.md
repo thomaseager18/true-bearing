@@ -21,6 +21,7 @@ Your app address will be: **https://thomaseager18.github.io/true-bearing/**
 1. supabase.com → New project → Name `true-bearing`, region closest to you (e.g. South Africa / eu-west), strong DB password → Create.
 2. When it's ready: **SQL Editor → New query** → paste all of `sql/01_tables.sql` → **Run**.
    - **Check:** the result lists 9 tables and every row says `rls_on = true`.
+   - Then **New query** → paste all of `sql/03_grants.sql` → **Run**. (Newer Supabase projects do not hand out table permissions automatically; without this, sign-in fails with "permission denied for table google_tokens".)
 3. **Project Settings → API**: copy the **Project URL** and the **anon public** key. (Never copy the `service_role` key anywhere.)
 
 ## Step 3 — Google Cloud: calendar access (20 min)
